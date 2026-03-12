@@ -24,8 +24,11 @@ O esquema abaixo detalha como os dados estão estruturados:
 O projeto utiliza um script Cypher robusto que realiza:
 1.  **Criação de Constraints:** Garante a unicidade de IDs para todos os nós, evitando duplicidade e otimizando a indexação.
 2.  **Carga de Nós:** Inserção de 10 usuários, 10 filmes/séries e entidades de apoio (atores/diretores).
-3.  **Criação de Relacionamentos:** Mapeamento completo das interações e metadados.4. 
+3.  **Criação de Relacionamentos:** Mapeamento completo das interações e metadados.
   
 ## 🚀 Como Executar
 1. Copie o conteúdo do arquivo [scripts/carga_dados.cypher](./scripts/carga_dados.cypher).
 2. Cole no terminal do Neo4j Browser.
+   
+## 🎓 Créditos
+Projeto desenvolvido como desafio prático para a plataforma DIO (Digital Innovation One) por RenatoFMS.
